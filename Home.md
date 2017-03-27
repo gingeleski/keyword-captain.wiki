@@ -1,1 +1,1 @@
-Welcome to the keyword-captain wiki!
+Welcome to the Keyword Captain wiki.
